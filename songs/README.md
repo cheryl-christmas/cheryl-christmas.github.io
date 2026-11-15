@@ -1,3 +1,3 @@
-Music files for the invite:
-- s1.mp3 — the Christmas song that loops all the time
-- m1.mp3, m2.mp3, m3.mp3 — "mistake" songs (one plays at random for ~5 seconds when someone messes up)
+- main.mp3 — Jingle Bell Rock, loops all the time
+- naughty-small.mp3 — plays at naughty level 1, 2, 4, 5, 7…
+- naughty-big.mp3 — plays at naughty level 3, 6, 9…
